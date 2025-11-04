@@ -1,0 +1,50 @@
+body{
+    background-color: aquamarine;
+    color: rgb(83, 122, 153);
+    width: auto;
+    text-align: center;
+}
+h1{
+    font-family: 'Broadway';
+    font-size: 40px;
+    font-style:normal;
+    text-align: center;
+    letter-spacing: 5px;
+    background-color: gray;
+    color: lightblue;
+}
+h2{
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    color: gainsboro;
+    background-color: rgb(11, 167, 167);
+}
+img{
+    width: 50%;
+    max-width: 400px;
+}
+p{
+    font-size: 15px;
+    text-align: justify;
+}
+.tartalom{
+    width: 70%;
+    border: 40px;
+    padding: 300px;
+    margin: 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    margin: auto;
+}
+a{
+    font-style: italic;
+    text-decoration: none;
+    color: blue;
+}
+.menu{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+@media screen and (min-width: 100px) and (max-width: 150px){
+    
+}
