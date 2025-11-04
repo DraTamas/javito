@@ -1,50 +1,132 @@
-body{
-    background-color: aquamarine;
-    color: rgb(83, 122, 153);
-    width: auto;
-    text-align: center;
+body {
+    background-color: #e0f7fa;
+    color: #2b3d4f;
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
 }
-h1{
-    font-family: 'Broadway';
+
+/* ======= Fejléc ======= */
+.fejlec {
+    background-color: #007b7b;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.fejlec h1 {
+    font-family: 'Playfair Display', serif;
     font-size: 40px;
-    font-style:normal;
+    margin-bottom: 20px;
+    letter-spacing: 4px;
+}
+
+/* ======= Menü ======= */
+.menu {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    background-color: #009999;
+    gap: 10px;
+    padding: 15px;
+}
+
+.menu a {
+    display: block;
+    background-color: #008080;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+    padding: 8px;
+    border-radius: 6px;
     text-align: center;
-    letter-spacing: 5px;
-    background-color: gray;
-    color: lightblue;
 }
-h2{
-    font-size: 20px;
-    font-family: 'Courier New', Courier, monospace;
-    color: gainsboro;
-    background-color: rgb(11, 167, 167);
+
+.menu a:hover {
+    background-color: #00b3b3;
 }
-img{
-    width: 50%;
-    max-width: 400px;
+
+/* ======= Bevezetés ======= */
+.bevezetes {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 0 20px;
 }
-p{
-    font-size: 15px;
+
+.bevezetes p {
+    font-size: 16px;
     text-align: justify;
 }
-.tartalom{
-    width: 70%;
-    border: 40px;
-    padding: 300px;
-    margin: 100px;
+
+/* ======= Tartalom (grid) ======= */
+.tartalom {
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    margin: auto;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    width: 90%;
+    margin: 40px auto;
+    text-align: center;
 }
-a{
+
+/* ======= Egyes tartalmi blokkok ======= */
+.blokk {
+    background-color: #f8ffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+}
+
+.blokk h2 {
+    color: #004d4d;
+    border-bottom: 2px solid #007b7b;
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+    font-size: 22px;
+}
+
+.blokk p {
+    text-align: justify;
+    font-size: 16px;
+}
+
+.blokk ol {
+    text-align: left;
+    padding-left: 30px;
+}
+
+/* ======= Képek ======= */
+.blokk img {
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    margin: 15px 0;
+}
+
+/* ======= Linkek ======= */
+a {
     font-style: italic;
+    color: #0066cc;
     text-decoration: none;
-    color: blue;
 }
-.menu{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+
+a:hover {
+    text-decoration: underline;
 }
-@media screen and (min-width: 100px) and (max-width: 150px){
-    
+
+/* ======= Lábléc ======= */
+.lablec {
+    background-color: #007b7b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+    margin-top: 40px;
+}
+
+.lablec a {
+    color: #ffd700;
+}
+
+.lablec a:hover {
+    text-decoration: underline;
 }
